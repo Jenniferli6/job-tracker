@@ -1,8 +1,8 @@
 {
-  "scanned_at": "2026-12-21T11:30:59+00:00",
+  "scanned_at": "2026-12-21T22:57:19+00:00",
   "boards_scanned": 279,
   "boards_failed": 180,
-  "open_roles": 1314,
+  "open_roles": 1309,
   "roles": [
     {
       "company": "15Five",
@@ -136,16 +136,6 @@
     },
     {
       "company": "Adyen",
-      "title": "Senior Optimization Data Analyst",
-      "location": "Chicago",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8458674",
-      "platform": "greenhouse",
-      "matched_role": "Data Analyst",
-      "job_id": "8458674",
-      "posted_date": "2026-12-08"
-    },
-    {
-      "company": "Adyen",
       "title": "Staff Machine Learning Engineer, Financial Products",
       "location": "San Francisco",
       "url": "https://job-boards.greenhouse.io/adyen/jobs/8160968",
@@ -167,11 +157,11 @@
     {
       "company": "Affirm",
       "title": "Manager, Machine Learning Engineering, Checkout",
-      "location": "Remote Poland",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8041423003",
+      "location": "Remote UK",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8013440003",
       "platform": "greenhouse",
       "matched_role": "Machine Learning Engineer",
-      "job_id": "8041423003",
+      "job_id": "8013440003",
       "posted_date": "2026-10-27"
     },
     {
@@ -187,11 +177,11 @@
     {
       "company": "Affirm",
       "title": "Manager, Machine Learning Engineering, Checkout",
-      "location": "Remote UK",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8013440003",
+      "location": "Remote Poland",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8041423003",
       "platform": "greenhouse",
       "matched_role": "Machine Learning Engineer",
-      "job_id": "8013440003",
+      "job_id": "8041423003",
       "posted_date": "2026-10-27"
     },
     {
@@ -227,16 +217,6 @@
     {
       "company": "Affirm",
       "title": "Staff Machine Learning Engineer (Credit International ML)",
-      "location": "Remote UK",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8231491003",
-      "platform": "greenhouse",
-      "matched_role": "Machine Learning Engineer",
-      "job_id": "8231491003",
-      "posted_date": "2026-12-10"
-    },
-    {
-      "company": "Affirm",
-      "title": "Staff Machine Learning Engineer (Credit International ML)",
       "location": "Remote Spain",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8231488003",
       "platform": "greenhouse",
@@ -255,14 +235,14 @@
       "posted_date": "2026-10-28"
     },
     {
-      "company": "Airbnb",
-      "title": "Machine Learning Engineer, Assistance Engineering",
-      "location": "Remote-USA",
-      "url": "https://careers.airbnb.com/positions/7826337?gh_jid=7826337",
+      "company": "Affirm",
+      "title": "Staff Machine Learning Engineer (Credit International ML)",
+      "location": "Remote UK",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8231491003",
       "platform": "greenhouse",
       "matched_role": "Machine Learning Engineer",
-      "job_id": "7826337",
-      "posted_date": "2026-04-20"
+      "job_id": "8231491003",
+      "posted_date": "2026-12-10"
     },
     {
       "company": "Airbnb",
@@ -273,6 +253,16 @@
       "matched_role": "Machine Learning Engineer",
       "job_id": "7716341",
       "posted_date": "2026-03-22"
+    },
+    {
+      "company": "Airbnb",
+      "title": "Machine Learning Engineer, Assistance Engineering",
+      "location": "Remote-USA",
+      "url": "https://careers.airbnb.com/positions/7826337?gh_jid=7826337",
+      "platform": "greenhouse",
+      "matched_role": "Machine Learning Engineer",
+      "job_id": "7826337",
+      "posted_date": "2026-04-20"
     },
     {
       "company": "Airbnb",
@@ -807,16 +797,6 @@
     {
       "company": "Anthropic",
       "title": "Forward Deployed Engineer",
-      "location": "London, UK",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5423029008",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "5423029008",
-      "posted_date": "2026-09-14"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Forward Deployed Engineer",
       "location": "Munich, Germany",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
       "platform": "greenhouse",
@@ -846,6 +826,16 @@
     },
     {
       "company": "Anthropic",
+      "title": "Forward Deployed Engineer",
+      "location": "London, UK",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5423029008",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "5423029008",
+      "posted_date": "2026-09-14"
+    },
+    {
+      "company": "Anthropic",
       "title": "Manager, Applied AI Engineer Specialists",
       "location": "London, UK",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390774008",
@@ -867,6 +857,16 @@
     {
       "company": "Anthropic",
       "title": "Manager, Forward Deployed Engineering",
+      "location": "New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5099753008",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "5099753008",
+      "posted_date": "2026-02-05"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Manager, Forward Deployed Engineering",
       "location": "Munich, Germany",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5442048008",
       "platform": "greenhouse",
@@ -883,16 +883,6 @@
       "matched_role": "Forward Deployed Engineer",
       "job_id": "5471721008",
       "posted_date": "2026-11-04"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Manager, Forward Deployed Engineering",
-      "location": "New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5099753008",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "5099753008",
-      "posted_date": "2026-02-05"
     },
     {
       "company": "Anthropic",
@@ -1077,21 +1067,21 @@
     {
       "company": "Anthropic",
       "title": "Research Engineer, Machine Learning (RL Velocity)",
-      "location": "London, UK",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
-      "platform": "greenhouse",
-      "matched_role": "Research Engineer",
-      "job_id": "5198074008",
-      "posted_date": "2026-04-23"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Research Engineer, Machine Learning (RL Velocity)",
       "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198108008",
       "platform": "greenhouse",
       "matched_role": "Research Engineer",
       "job_id": "5198108008",
+      "posted_date": "2026-04-23"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Research Engineer, Machine Learning (RL Velocity)",
+      "location": "London, UK",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
+      "platform": "greenhouse",
+      "matched_role": "Research Engineer",
+      "job_id": "5198074008",
       "posted_date": "2026-04-23"
     },
     {
@@ -1137,22 +1127,22 @@
     {
       "company": "Anthropic",
       "title": "Research Engineer, Production Model Post-Training",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4613592008",
-      "platform": "greenhouse",
-      "matched_role": "Research Engineer",
-      "job_id": "4613592008",
-      "posted_date": "2025-04-01"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Research Engineer, Production Model Post-Training",
       "location": "Z\u00fcrich, CH",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5112018008",
       "platform": "greenhouse",
       "matched_role": "Research Engineer",
       "job_id": "5112018008",
       "posted_date": "2026-02-12"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Research Engineer, Production Model Post-Training",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4613592008",
+      "platform": "greenhouse",
+      "matched_role": "Research Engineer",
+      "job_id": "4613592008",
+      "posted_date": "2025-04-01"
     },
     {
       "company": "Anthropic",
@@ -1516,16 +1506,6 @@
     },
     {
       "company": "Bill.com",
-      "title": "Senior Product Data Analyst - AP & Network Analytics",
-      "location": "Draper, Utah, United States; San Jose, California, United States",
-      "url": "https://www.bill.com/job?6204385004&gh_jid=6204385004",
-      "platform": "greenhouse",
-      "matched_role": "Data Analyst",
-      "job_id": "6204385004",
-      "posted_date": "2026-09-22"
-    },
-    {
-      "company": "Bill.com",
       "title": "Staff Applied AI Engineer",
       "location": "United States",
       "url": "https://www.bill.com/job?6265813004&gh_jid=6265813004",
@@ -1547,22 +1527,22 @@
     {
       "company": "Block",
       "title": "Senior Analytics Engineer, AI & DX Analytics",
-      "location": "Bay Area, CA, United States of America",
-      "url": "http://block.xyz/careers/jobs/5424561008?gh_jid=5424561008",
-      "platform": "greenhouse",
-      "matched_role": "Analytics Engineer",
-      "job_id": "5424561008",
-      "posted_date": "2026-09-17"
-    },
-    {
-      "company": "Block",
-      "title": "Senior Analytics Engineer, AI & DX Analytics",
       "location": "New York, NY, United States of America",
       "url": "http://block.xyz/careers/jobs/5434325008?gh_jid=5434325008",
       "platform": "greenhouse",
       "matched_role": "Analytics Engineer",
       "job_id": "5434325008",
       "posted_date": "2026-09-24"
+    },
+    {
+      "company": "Block",
+      "title": "Senior Analytics Engineer, AI & DX Analytics",
+      "location": "Bay Area, CA, United States of America",
+      "url": "http://block.xyz/careers/jobs/5424561008?gh_jid=5424561008",
+      "platform": "greenhouse",
+      "matched_role": "Analytics Engineer",
+      "job_id": "5424561008",
+      "posted_date": "2026-09-17"
     },
     {
       "company": "Block",
@@ -1607,16 +1587,6 @@
     {
       "company": "Braze",
       "title": "People Data Analyst",
-      "location": "Chicago",
-      "url": "https://job-boards.greenhouse.io/braze/jobs/8400082",
-      "platform": "greenhouse",
-      "matched_role": "Data Analyst",
-      "job_id": "8400082",
-      "posted_date": "2026-11-30"
-    },
-    {
-      "company": "Braze",
-      "title": "People Data Analyst",
       "location": "New York City",
       "url": "https://job-boards.greenhouse.io/braze/jobs/8400152",
       "platform": "greenhouse",
@@ -1626,23 +1596,13 @@
     },
     {
       "company": "Braze",
-      "title": "Senior Analytics Engineer I",
+      "title": "People Data Analyst",
       "location": "Chicago",
-      "url": "https://job-boards.greenhouse.io/braze/jobs/8412513",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8400082",
       "platform": "greenhouse",
-      "matched_role": "Analytics Engineer",
-      "job_id": "8412513",
-      "posted_date": "2026-11-23"
-    },
-    {
-      "company": "Braze",
-      "title": "Senior Analytics Engineer I",
-      "location": "Austin",
-      "url": "https://job-boards.greenhouse.io/braze/jobs/8412517",
-      "platform": "greenhouse",
-      "matched_role": "Analytics Engineer",
-      "job_id": "8412517",
-      "posted_date": "2026-11-23"
+      "matched_role": "Data Analyst",
+      "job_id": "8400082",
+      "posted_date": "2026-11-30"
     },
     {
       "company": "Braze",
@@ -1666,13 +1626,23 @@
     },
     {
       "company": "Braze",
-      "title": "Staff Applied Scientist",
+      "title": "Senior Analytics Engineer I",
       "location": "Chicago",
-      "url": "https://job-boards.greenhouse.io/braze/jobs/8170742",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8412513",
       "platform": "greenhouse",
-      "matched_role": "Applied Scientist",
-      "job_id": "8170742",
-      "posted_date": "2026-09-01"
+      "matched_role": "Analytics Engineer",
+      "job_id": "8412513",
+      "posted_date": "2026-11-23"
+    },
+    {
+      "company": "Braze",
+      "title": "Senior Analytics Engineer I",
+      "location": "Austin",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8412517",
+      "platform": "greenhouse",
+      "matched_role": "Analytics Engineer",
+      "job_id": "8412517",
+      "posted_date": "2026-11-23"
     },
     {
       "company": "Braze",
@@ -1682,6 +1652,16 @@
       "platform": "greenhouse",
       "matched_role": "Applied Scientist",
       "job_id": "8170743",
+      "posted_date": "2026-09-01"
+    },
+    {
+      "company": "Braze",
+      "title": "Staff Applied Scientist",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8159431",
+      "platform": "greenhouse",
+      "matched_role": "Applied Scientist",
+      "job_id": "8159431",
       "posted_date": "2026-09-01"
     },
     {
@@ -1697,21 +1677,21 @@
     {
       "company": "Braze",
       "title": "Staff Applied Scientist",
-      "location": "New York City",
-      "url": "https://job-boards.greenhouse.io/braze/jobs/8159431",
+      "location": "Chicago",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8170742",
       "platform": "greenhouse",
       "matched_role": "Applied Scientist",
-      "job_id": "8159431",
+      "job_id": "8170742",
       "posted_date": "2026-09-01"
     },
     {
       "company": "Braze",
       "title": "Staff Machine Learning Engineer, ML Platform",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/braze/jobs/8209438",
+      "location": "Austin",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8209425",
       "platform": "greenhouse",
       "matched_role": "Machine Learning Engineer",
-      "job_id": "8209438",
+      "job_id": "8209425",
       "posted_date": "2026-09-16"
     },
     {
@@ -1727,21 +1707,21 @@
     {
       "company": "Braze",
       "title": "Staff Machine Learning Engineer, ML Platform",
-      "location": "New York City",
-      "url": "https://job-boards.greenhouse.io/braze/jobs/8195997",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8209438",
       "platform": "greenhouse",
       "matched_role": "Machine Learning Engineer",
-      "job_id": "8195997",
+      "job_id": "8209438",
       "posted_date": "2026-09-16"
     },
     {
       "company": "Braze",
       "title": "Staff Machine Learning Engineer, ML Platform",
-      "location": "Austin",
-      "url": "https://job-boards.greenhouse.io/braze/jobs/8209425",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8195997",
       "platform": "greenhouse",
       "matched_role": "Machine Learning Engineer",
-      "job_id": "8209425",
+      "job_id": "8195997",
       "posted_date": "2026-09-16"
     },
     {
@@ -1905,6 +1885,16 @@
       "posted_date": "2026-10-22"
     },
     {
+      "company": "Chime",
+      "title": "Staff Data Scientist, Product Marketing",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8941673002?gh_jid=8941673002",
+      "platform": "greenhouse",
+      "matched_role": "Data Scientist",
+      "job_id": "8941673002",
+      "posted_date": "2026-11-16"
+    },
+    {
       "company": "ClickUp",
       "title": "Machine Learning Engineer, Ranking & Retrieval",
       "location": "United States",
@@ -2038,31 +2028,31 @@
       "company": "Cloudflare",
       "title": "Senior Forward Deployed Engineer",
       "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8265704?gh_jid=8265704",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8265704",
-      "posted_date": "2026-10-08"
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Senior Forward Deployed Engineer",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8385867",
-      "posted_date": "2026-11-13"
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Senior Forward Deployed Engineer",
-      "location": "Hybrid",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8206674?gh_jid=8206674",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
       "job_id": "8206674",
       "posted_date": "2026-09-21"
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Senior Forward Deployed Engineer",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8476869?gh_jid=8476869",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8476869",
+      "posted_date": "2026-12-15"
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Senior Forward Deployed Engineer",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8265704?gh_jid=8265704",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8265704",
+      "posted_date": "2026-10-08"
     },
     {
       "company": "Cloudflare",
@@ -2078,11 +2068,11 @@
       "company": "Cloudflare",
       "title": "Senior Forward Deployed Engineer",
       "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8476869?gh_jid=8476869",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
-      "job_id": "8476869",
-      "posted_date": "2026-12-15"
+      "job_id": "8385867",
+      "posted_date": "2026-11-13"
     },
     {
       "company": "Cloudflare",
@@ -2596,16 +2586,6 @@
     },
     {
       "company": "Coinbase",
-      "title": "Analytics Engineer Intern",
-      "location": "Hybrid - New York, NY",
-      "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
-      "platform": "greenhouse",
-      "matched_role": "Analytics Engineer",
-      "job_id": "8175471",
-      "posted_date": "2026-09-08"
-    },
-    {
-      "company": "Coinbase",
       "title": "Data Analytics Engineer",
       "location": "Remote - USA",
       "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
@@ -2888,21 +2868,21 @@
       "company": "Coupang",
       "title": "Senior Staff Data Scientist",
       "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8048155",
-      "platform": "greenhouse",
-      "matched_role": "Data Scientist",
-      "job_id": "8048155",
-      "posted_date": "2026-08-11"
-    },
-    {
-      "company": "Coupang",
-      "title": "Senior Staff Data Scientist",
-      "location": "Seoul, South Korea",
       "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8239021",
       "platform": "greenhouse",
       "matched_role": "Data Scientist",
       "job_id": "8239021",
       "posted_date": "2026-10-12"
+    },
+    {
+      "company": "Coupang",
+      "title": "Senior Staff Data Scientist",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8048155",
+      "platform": "greenhouse",
+      "matched_role": "Data Scientist",
+      "job_id": "8048155",
+      "posted_date": "2026-08-11"
     },
     {
       "company": "Coupang",
@@ -3337,21 +3317,21 @@
     {
       "company": "Dashlane",
       "title": "Senior Fullstack AI Engineer ",
-      "location": "New York, NY",
-      "url": "https://job-boards.greenhouse.io/dashlane/jobs/8473473",
-      "platform": "greenhouse",
-      "matched_role": "AI Engineer",
-      "job_id": "8473473",
-      "posted_date": "2026-12-10"
-    },
-    {
-      "company": "Dashlane",
-      "title": "Senior Fullstack AI Engineer ",
       "location": "Paris, France",
       "url": "https://job-boards.greenhouse.io/dashlane/jobs/8469287",
       "platform": "greenhouse",
       "matched_role": "AI Engineer",
       "job_id": "8469287",
+      "posted_date": "2026-12-10"
+    },
+    {
+      "company": "Dashlane",
+      "title": "Senior Fullstack AI Engineer ",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/dashlane/jobs/8473473",
+      "platform": "greenhouse",
+      "matched_role": "AI Engineer",
+      "job_id": "8473473",
       "posted_date": "2026-12-10"
     },
     {
@@ -3517,6 +3497,16 @@
     {
       "company": "Databricks",
       "title": "Forward Deployed Engineer",
+      "location": "Seoul, South Korea",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8540455002",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8540455002",
+      "posted_date": "2026-05-13"
+    },
+    {
+      "company": "Databricks",
+      "title": "Forward Deployed Engineer",
       "location": "Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New York; Remote - California; San Francisco, California; Seattle, Washington",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002",
       "platform": "greenhouse",
@@ -3543,16 +3533,6 @@
       "matched_role": "Forward Deployed Engineer",
       "job_id": "8969769002",
       "posted_date": "2026-12-14"
-    },
-    {
-      "company": "Databricks",
-      "title": "Forward Deployed Engineer",
-      "location": "Seoul, South Korea",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8540455002",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8540455002",
-      "posted_date": "2026-05-13"
     },
     {
       "company": "Databricks",
@@ -3677,22 +3657,22 @@
     {
       "company": "Databricks",
       "title": "Senior Engagement Manager, Forward Deployed Engineering",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8910866002",
-      "posted_date": "2026-12-01"
-    },
-    {
-      "company": "Databricks",
-      "title": "Senior Engagement Manager, Forward Deployed Engineering",
       "location": "London, United Kingdom",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8884904002",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
       "job_id": "8884904002",
       "posted_date": "2026-10-15"
+    },
+    {
+      "company": "Databricks",
+      "title": "Senior Engagement Manager, Forward Deployed Engineering",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8910866002",
+      "posted_date": "2026-12-01"
     },
     {
       "company": "Databricks",
@@ -3757,22 +3737,22 @@
     {
       "company": "Databricks",
       "title": "Sr. Engagement Manager, FDE",
-      "location": "Munich, Germany; Z\u00fcrich, Switzerland",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885045002",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8885045002",
-      "posted_date": "2026-10-15"
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Engagement Manager, FDE",
       "location": "Singapore",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829903002",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
       "job_id": "8829903002",
       "posted_date": "2026-09-23"
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Engagement Manager, FDE",
+      "location": "Munich, Germany; Z\u00fcrich, Switzerland",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885045002",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8885045002",
+      "posted_date": "2026-10-15"
     },
     {
       "company": "Databricks",
@@ -3783,16 +3763,6 @@
       "matched_role": "Forward Deployed Engineer",
       "job_id": "8490644002",
       "posted_date": "2026-09-29"
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Forward Deployed Engineer",
-      "location": "Western Australia, Australia",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8514430002",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8514430002",
-      "posted_date": "2026-04-21"
     },
     {
       "company": "Databricks",
@@ -3816,62 +3786,22 @@
     },
     {
       "company": "Databricks",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-      "location": "Central - United States",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8438791002",
+      "title": "Sr. Forward Deployed Engineer",
+      "location": "Western Australia, Australia",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8514430002",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
-      "job_id": "8438791002",
-      "posted_date": "2026-06-22"
+      "job_id": "8514430002",
+      "posted_date": "2026-04-21"
     },
     {
       "company": "Databricks",
       "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-      "location": "Washington, D.C.",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592952002",
+      "location": "Dallas, Texas",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592928002",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
-      "job_id": "8592952002",
-      "posted_date": "2026-06-22"
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-      "location": "Charlotte, North Carolina",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592951002",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8592951002",
-      "posted_date": "2026-06-22"
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-      "location": "New York City, New York",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592942002",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8592942002",
-      "posted_date": "2026-06-22"
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-      "location": "Philadelphia, Pennsylvania",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592939002",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8592939002",
-      "posted_date": "2026-06-22"
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-      "location": "Chicago, Illinois",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592938002",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8592938002",
+      "job_id": "8592928002",
       "posted_date": "2026-06-22"
     },
     {
@@ -3887,11 +3817,51 @@
     {
       "company": "Databricks",
       "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-      "location": "Dallas, Texas",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592928002",
+      "location": "Chicago, Illinois",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592938002",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
-      "job_id": "8592928002",
+      "job_id": "8592938002",
+      "posted_date": "2026-06-22"
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "location": "Philadelphia, Pennsylvania",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592939002",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8592939002",
+      "posted_date": "2026-06-22"
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "location": "New York City, New York",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592942002",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8592942002",
+      "posted_date": "2026-06-22"
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "location": "Charlotte, North Carolina",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592951002",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8592951002",
+      "posted_date": "2026-06-22"
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "location": "Washington, D.C.",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592952002",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8592952002",
       "posted_date": "2026-06-22"
     },
     {
@@ -3902,6 +3872,16 @@
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
       "job_id": "8592908002",
+      "posted_date": "2026-06-22"
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "location": "Central - United States",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8438791002",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8438791002",
       "posted_date": "2026-06-22"
     },
     {
@@ -3997,22 +3977,22 @@
     {
       "company": "Databricks",
       "title": "Sr. Staff Forward Deployed Engineer",
-      "location": "Remote - Washington D.C.; Washington, D.C.",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951023002",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8951023002",
-      "posted_date": "2026-11-20"
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Staff Forward Deployed Engineer",
       "location": "Singapore",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8555674002",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
       "job_id": "8555674002",
       "posted_date": "2026-07-09"
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Staff Forward Deployed Engineer",
+      "location": "Remote - Washington D.C.; Washington, D.C.",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951023002",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8951023002",
+      "posted_date": "2026-11-20"
     },
     {
       "company": "Databricks",
@@ -4037,22 +4017,22 @@
     {
       "company": "Databricks",
       "title": "Staff Forward Deployed Engineer",
-      "location": "Remote - India",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8530855002",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8530855002",
-      "posted_date": "2026-07-08"
-    },
-    {
-      "company": "Databricks",
-      "title": "Staff Forward Deployed Engineer",
       "location": "USCA",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893780002",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
       "job_id": "8893780002",
       "posted_date": "2026-11-05"
+    },
+    {
+      "company": "Databricks",
+      "title": "Staff Forward Deployed Engineer",
+      "location": "Remote - India",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8530855002",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8530855002",
+      "posted_date": "2026-07-08"
     },
     {
       "company": "Databricks",
@@ -4337,11 +4317,11 @@
     {
       "company": "Dropbox",
       "title": "FDE & AI Platform Engineering Manager, Corp IT",
-      "location": "Remote - Canada: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
+      "location": "Remote - Mexico",
+      "url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
-      "job_id": "8328492",
+      "job_id": "8328489",
       "posted_date": "2026-12-11"
     },
     {
@@ -4357,11 +4337,11 @@
     {
       "company": "Dropbox",
       "title": "FDE & AI Platform Engineering Manager, Corp IT",
-      "location": "Remote - Mexico",
-      "url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489",
+      "location": "Remote - Canada: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
-      "job_id": "8328489",
+      "job_id": "8328492",
       "posted_date": "2026-12-11"
     },
     {
@@ -4436,16 +4416,6 @@
     },
     {
       "company": "Elastic",
-      "title": "Analytics Engineer, HR Analytics",
-      "location": "United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8244449&gh_jid=8244449",
-      "platform": "greenhouse",
-      "matched_role": "Analytics Engineer",
-      "job_id": "8244449",
-      "posted_date": "2026-10-05"
-    },
-    {
-      "company": "Elastic",
       "title": "Principal Security Research Engineer, AI Security (Endpoint)",
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8468914&gh_jid=8468914",
@@ -4457,22 +4427,22 @@
     {
       "company": "Elastic",
       "title": "Senior Security Research Engineer",
-      "location": "United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8347901&gh_jid=8347901",
-      "platform": "greenhouse",
-      "matched_role": "Research Engineer",
-      "job_id": "8347901",
-      "posted_date": "2026-11-02"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Security Research Engineer",
       "location": "Canada",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8161836&gh_jid=8161836",
       "platform": "greenhouse",
       "matched_role": "Research Engineer",
       "job_id": "8161836",
       "posted_date": "2026-08-27"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Security Research Engineer",
+      "location": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8347901&gh_jid=8347901",
+      "platform": "greenhouse",
+      "matched_role": "Research Engineer",
+      "job_id": "8347901",
+      "posted_date": "2026-11-02"
     },
     {
       "company": "Elastic",
@@ -4577,16 +4547,6 @@
     {
       "company": "Epic Games",
       "title": "ML Engineer, Memory",
-      "location": "Porto Alegre,Rio Grande do Sul,Brazil",
-      "url": "https://epicgames.com/careers/jobs/6142418004?gh_jid=6142418004",
-      "platform": "greenhouse",
-      "matched_role": "Machine Learning Engineer",
-      "job_id": "6142418004",
-      "posted_date": "2026-08-12"
-    },
-    {
-      "company": "Epic Games",
-      "title": "ML Engineer, Memory",
       "location": "London,England,United Kingdom",
       "url": "https://epicgames.com/careers/jobs/6141143004?gh_jid=6141143004",
       "platform": "greenhouse",
@@ -4596,13 +4556,13 @@
     },
     {
       "company": "Epic Games",
-      "title": "Senior Data Scientist, Transparency & Regulatory",
-      "location": "BLANK,BLANK,Multiple Locations",
-      "url": "https://epicgames.com/careers/jobs/6231468004?gh_jid=6231468004",
+      "title": "ML Engineer, Memory",
+      "location": "Porto Alegre,Rio Grande do Sul,Brazil",
+      "url": "https://epicgames.com/careers/jobs/6142418004?gh_jid=6142418004",
       "platform": "greenhouse",
-      "matched_role": "Data Scientist",
-      "job_id": "6231468004",
-      "posted_date": "2026-10-21"
+      "matched_role": "Machine Learning Engineer",
+      "job_id": "6142418004",
+      "posted_date": "2026-08-12"
     },
     {
       "company": "Epic Games",
@@ -4616,12 +4576,12 @@
     },
     {
       "company": "Epic Games",
-      "title": "Senior Machine Learning Engineer, Discovery Recommendations",
-      "location": "Cary,North Carolina,United States",
-      "url": "https://epicgames.com/careers/jobs/6180210004?gh_jid=6180210004",
+      "title": "Senior Data Scientist, Transparency & Regulatory",
+      "location": "BLANK,BLANK,Multiple Locations",
+      "url": "https://epicgames.com/careers/jobs/6231468004?gh_jid=6231468004",
       "platform": "greenhouse",
-      "matched_role": "Machine Learning Engineer",
-      "job_id": "6180210004",
+      "matched_role": "Data Scientist",
+      "job_id": "6231468004",
       "posted_date": "2026-10-21"
     },
     {
@@ -4632,6 +4592,16 @@
       "platform": "greenhouse",
       "matched_role": "Machine Learning Engineer",
       "job_id": "6231410004",
+      "posted_date": "2026-10-21"
+    },
+    {
+      "company": "Epic Games",
+      "title": "Senior Machine Learning Engineer, Discovery Recommendations",
+      "location": "Cary,North Carolina,United States",
+      "url": "https://epicgames.com/careers/jobs/6180210004?gh_jid=6180210004",
+      "platform": "greenhouse",
+      "matched_role": "Machine Learning Engineer",
+      "job_id": "6180210004",
       "posted_date": "2026-10-21"
     },
     {
@@ -5236,16 +5206,6 @@
     },
     {
       "company": "GitLab",
-      "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog ",
-      "location": "Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940898002",
-      "platform": "greenhouse",
-      "matched_role": "AI Engineer",
-      "job_id": "8940898002",
-      "posted_date": "2026-11-17"
-    },
-    {
-      "company": "GitLab",
       "title": "Data Scientist, Enterprise Analytics",
       "location": "Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
@@ -5303,6 +5263,16 @@
       "matched_role": "Research Engineer",
       "job_id": "8937275002",
       "posted_date": "2026-11-24"
+    },
+    {
+      "company": "GitLab",
+      "title": "Staff Software Engineer, AI Engineering: Agent Foundations",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
+      "platform": "greenhouse",
+      "matched_role": "AI Engineer",
+      "job_id": "8988161002",
+      "posted_date": "2026-12-21"
     },
     {
       "company": "GitLab",
@@ -5447,6 +5417,16 @@
     {
       "company": "Graphcore",
       "title": "Senior Machine Learning Engineer (Large Systems)",
+      "location": "London, UK",
+      "url": "https://job-boards.greenhouse.io/graphcore/jobs/8881592002",
+      "platform": "greenhouse",
+      "matched_role": "Machine Learning Engineer",
+      "job_id": "8881592002",
+      "posted_date": "2026-10-09"
+    },
+    {
+      "company": "Graphcore",
+      "title": "Senior Machine Learning Engineer (Large Systems)",
       "location": "Gda\u0144sk, Pomeranian Voivodeship, Poland",
       "url": "https://job-boards.greenhouse.io/graphcore/jobs/8564387002",
       "platform": "greenhouse",
@@ -5462,16 +5442,6 @@
       "platform": "greenhouse",
       "matched_role": "Machine Learning Engineer",
       "job_id": "8881587002",
-      "posted_date": "2026-10-09"
-    },
-    {
-      "company": "Graphcore",
-      "title": "Senior Machine Learning Engineer (Large Systems)",
-      "location": "London, UK",
-      "url": "https://job-boards.greenhouse.io/graphcore/jobs/8881592002",
-      "platform": "greenhouse",
-      "matched_role": "Machine Learning Engineer",
-      "job_id": "8881592002",
       "posted_date": "2026-10-09"
     },
     {
@@ -5927,16 +5897,6 @@
     {
       "company": "Intercom",
       "title": "Senior Forward Deployed Data Scientist",
-      "location": "New York, New York",
-      "url": "https://job-boards.greenhouse.io/intercom/jobs/8416797",
-      "platform": "greenhouse",
-      "matched_role": "Data Scientist",
-      "job_id": "8416797",
-      "posted_date": "2026-11-25"
-    },
-    {
-      "company": "Intercom",
-      "title": "Senior Forward Deployed Data Scientist",
       "location": "Chicago, Illinois",
       "url": "https://job-boards.greenhouse.io/intercom/jobs/8416775",
       "platform": "greenhouse",
@@ -5946,12 +5906,22 @@
     },
     {
       "company": "Intercom",
+      "title": "Senior Forward Deployed Data Scientist",
+      "location": "New York, New York",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8416797",
+      "platform": "greenhouse",
+      "matched_role": "Data Scientist",
+      "job_id": "8416797",
+      "posted_date": "2026-11-25"
+    },
+    {
+      "company": "Intercom",
       "title": "Senior Forward Deployed Engineer",
-      "location": "Chicago, Illinois",
-      "url": "https://job-boards.greenhouse.io/intercom/jobs/8333679",
+      "location": "San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8333690",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
-      "job_id": "8333679",
+      "job_id": "8333690",
       "posted_date": "2026-10-30"
     },
     {
@@ -5967,22 +5937,22 @@
     {
       "company": "Intercom",
       "title": "Senior Forward Deployed Engineer",
+      "location": "Chicago, Illinois",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8333679",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8333679",
+      "posted_date": "2026-10-30"
+    },
+    {
+      "company": "Intercom",
+      "title": "Senior Forward Deployed Engineer",
       "location": "Dublin, Ireland; London, England",
       "url": "https://job-boards.greenhouse.io/intercom/jobs/7556413",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
       "job_id": "7556413",
       "posted_date": "2026-01-26"
-    },
-    {
-      "company": "Intercom",
-      "title": "Senior Forward Deployed Engineer",
-      "location": "San Francisco, California",
-      "url": "https://job-boards.greenhouse.io/intercom/jobs/8333690",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8333690",
-      "posted_date": "2026-10-30"
     },
     {
       "company": "Isomorphic Labs",
@@ -6126,26 +6096,6 @@
     },
     {
       "company": "Klaviyo",
-      "title": "Senior Lead AI Engineer - G&A Systems",
-      "location": "San Francisco, CA",
-      "url": "https://www.klaviyo.com/careers/jobs/8044834003?gh_jid=8044834003",
-      "platform": "greenhouse",
-      "matched_role": "AI Engineer",
-      "job_id": "8044834003",
-      "posted_date": "2026-10-26"
-    },
-    {
-      "company": "Klaviyo",
-      "title": "Senior Lead AI Engineer - G&A Systems",
-      "location": "Boston, MA",
-      "url": "https://www.klaviyo.com/careers/jobs/8017125003?gh_jid=8017125003",
-      "platform": "greenhouse",
-      "matched_role": "AI Engineer",
-      "job_id": "8017125003",
-      "posted_date": "2026-10-26"
-    },
-    {
-      "company": "Klaviyo",
       "title": "Senior Lead Machine Learning Engineer",
       "location": "Palo Alto, CA",
       "url": "https://www.klaviyo.com/careers/jobs/8215589003?gh_jid=8215589003",
@@ -6243,16 +6193,6 @@
       "matched_role": "Machine Learning Engineer",
       "job_id": "5199878007",
       "posted_date": "2026-08-05"
-    },
-    {
-      "company": "Lucid Motors",
-      "title": "Senior Data Scientist",
-      "location": "Phoenix, AZ",
-      "url": "https://lucidmotors.com/careers/search/5221417007?gh_jid=5221417007",
-      "platform": "greenhouse",
-      "matched_role": "Data Scientist",
-      "job_id": "5221417007",
-      "posted_date": "2026-09-02"
     },
     {
       "company": "Lucid Motors",
@@ -6387,21 +6327,21 @@
     {
       "company": "Lyft",
       "title": "Staff Data Scientist, Rider Experience",
-      "location": "San Francisco, CA",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002",
-      "platform": "greenhouse",
-      "matched_role": "Data Scientist",
-      "job_id": "8988738002",
-      "posted_date": "2026-12-17"
-    },
-    {
-      "company": "Lyft",
-      "title": "Staff Data Scientist, Rider Experience",
       "location": "New York, NY",
       "url": "https://app.careerpuck.com/job-board/lyft/job/8989165002?gh_jid=8989165002",
       "platform": "greenhouse",
       "matched_role": "Data Scientist",
       "job_id": "8989165002",
+      "posted_date": "2026-12-17"
+    },
+    {
+      "company": "Lyft",
+      "title": "Staff Data Scientist, Rider Experience",
+      "location": "San Francisco, CA",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002",
+      "platform": "greenhouse",
+      "matched_role": "Data Scientist",
+      "job_id": "8988738002",
       "posted_date": "2026-12-17"
     },
     {
@@ -6656,16 +6596,6 @@
     },
     {
       "company": "Mercury",
-      "title": "Senior Data Analyst - Reconciliation",
-      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-      "url": "https://job-boards.greenhouse.io/mercury/jobs/6186428004",
-      "platform": "greenhouse",
-      "matched_role": "Data Analyst",
-      "job_id": "6186428004",
-      "posted_date": "2026-09-09"
-    },
-    {
-      "company": "Mercury",
       "title": "Senior Data Scientist - Credit and Lending ML",
       "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
       "url": "https://job-boards.greenhouse.io/mercury/jobs/6248613004",
@@ -6877,22 +6807,22 @@
     {
       "company": "MongoDB",
       "title": "Forward Deployed Engineer, Industry Solutions",
-      "location": "Gurugram",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8153125",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8153125",
-      "posted_date": "2026-09-15"
-    },
-    {
-      "company": "MongoDB",
-      "title": "Forward Deployed Engineer, Industry Solutions",
       "location": "Toronto",
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8153137",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
       "job_id": "8153137",
       "posted_date": "2026-09-16"
+    },
+    {
+      "company": "MongoDB",
+      "title": "Forward Deployed Engineer, Industry Solutions",
+      "location": "Gurugram",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8153125",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8153125",
+      "posted_date": "2026-09-15"
     },
     {
       "company": "MongoDB",
@@ -6918,7 +6848,7 @@
       "company": "Monte Carlo",
       "title": "Applied Forward Deployed Engineer (Post-Sales)",
       "location": "Remote, US",
-      "url": "https://jobs.ashbyhq.com/montecarlodata/be0320e9-f13f-4470-80a1-db9b8c9a6bb2",
+      "url": "https://jobs.ashbyhq.com/montecarlo.ai/be0320e9-f13f-4470-80a1-db9b8c9a6bb2",
       "platform": "ashby",
       "matched_role": "Forward Deployed Engineer",
       "job_id": "be0320e9-f13f-4470-80a1-db9b8c9a6bb2",
@@ -6928,7 +6858,7 @@
       "company": "Monte Carlo",
       "title": "Senior AI Engineer, Agentic Products",
       "location": "Remote, US",
-      "url": "https://jobs.ashbyhq.com/montecarlodata/bee6315c-3bc5-49b8-a6c0-1c36b3b59de6",
+      "url": "https://jobs.ashbyhq.com/montecarlo.ai/bee6315c-3bc5-49b8-a6c0-1c36b3b59de6",
       "platform": "ashby",
       "matched_role": "AI Engineer",
       "job_id": "bee6315c-3bc5-49b8-a6c0-1c36b3b59de6",
@@ -8416,16 +8346,6 @@
     },
     {
       "company": "Oscar Health",
-      "title": "Director, Analytics Engineering",
-      "location": "New York, New York, United States",
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8301400",
-      "platform": "greenhouse",
-      "matched_role": "Analytics Engineer",
-      "job_id": "8301400",
-      "posted_date": "2026-10-20"
-    },
-    {
-      "company": "Oscar Health",
       "title": "Senior Data Scientist I, Marketing",
       "location": "New York, New York, United States",
       "url": "https://oscarhealth.com/careers/jobs?gh_jid=8474778",
@@ -8653,6 +8573,16 @@
       "matched_role": "Machine Learning Engineer",
       "job_id": "8154261",
       "posted_date": "2026-09-01"
+    },
+    {
+      "company": "Peloton",
+      "title": "Machine Learning Engineer, CV",
+      "location": "New York, New York",
+      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499629",
+      "platform": "greenhouse",
+      "matched_role": "Machine Learning Engineer",
+      "job_id": "8499629",
+      "posted_date": "2026-12-21"
     },
     {
       "company": "Peloton",
@@ -9488,21 +9418,21 @@
       "company": "Pinterest",
       "title": "Staff Machine Learning Engineer",
       "location": "San Francisco, CA, US; Remote, US",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015543",
-      "platform": "greenhouse",
-      "matched_role": "Machine Learning Engineer",
-      "job_id": "8015543",
-      "posted_date": "2026-10-14"
-    },
-    {
-      "company": "Pinterest",
-      "title": "Staff Machine Learning Engineer",
-      "location": "San Francisco, CA, US; Remote, US",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8240355",
       "platform": "greenhouse",
       "matched_role": "Machine Learning Engineer",
       "job_id": "8240355",
       "posted_date": "2026-10-26"
+    },
+    {
+      "company": "Pinterest",
+      "title": "Staff Machine Learning Engineer",
+      "location": "San Francisco, CA, US; Remote, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015543",
+      "platform": "greenhouse",
+      "matched_role": "Machine Learning Engineer",
+      "job_id": "8015543",
+      "posted_date": "2026-10-14"
     },
     {
       "company": "Pinterest",
@@ -9553,16 +9483,6 @@
       "matched_role": "Machine Learning Engineer",
       "job_id": "8346516",
       "posted_date": "2026-11-19"
-    },
-    {
-      "company": "Plaid",
-      "title": "Data Scientist - Credit (Retros)",
-      "location": "New York City Office",
-      "url": "https://jobs.ashbyhq.com/plaid/9d8a139c-8f99-4049-b7bd-8de693820d7b",
-      "platform": "ashby",
-      "matched_role": "Data Scientist",
-      "job_id": "9d8a139c-8f99-4049-b7bd-8de693820d7b",
-      "posted_date": "2026-11-02"
     },
     {
       "company": "Plaid",
@@ -9673,6 +9593,16 @@
       "matched_role": "Research Engineer",
       "job_id": "8dc3f33a-b930-4c54-b4c4-3e6bd2ff28d3",
       "posted_date": "2026-12-18"
+    },
+    {
+      "company": "PostHog",
+      "title": "Data Scientist (Sales)",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/PostHog/f154781c-0777-4374-8108-5140de5f3871",
+      "platform": "ashby",
+      "matched_role": "Data Scientist",
+      "job_id": "f154781c-0777-4374-8108-5140de5f3871",
+      "posted_date": "2026-12-21"
     },
     {
       "company": "Ramp",
@@ -9817,21 +9747,21 @@
     {
       "company": "Reddit",
       "title": "Senior Machine Learning Engineer",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/6960831",
-      "platform": "greenhouse",
-      "matched_role": "Machine Learning Engineer",
-      "job_id": "6960831",
-      "posted_date": "2025-08-14"
-    },
-    {
-      "company": "Reddit",
-      "title": "Senior Machine Learning Engineer",
       "location": "Remote - Ontario, Canada",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/6960833",
       "platform": "greenhouse",
       "matched_role": "Machine Learning Engineer",
       "job_id": "6960833",
+      "posted_date": "2025-08-14"
+    },
+    {
+      "company": "Reddit",
+      "title": "Senior Machine Learning Engineer",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/6960831",
+      "platform": "greenhouse",
+      "matched_role": "Machine Learning Engineer",
+      "job_id": "6960831",
       "posted_date": "2025-08-14"
     },
     {
@@ -9937,21 +9867,21 @@
     {
       "company": "Reddit",
       "title": "Staff Data Scientist, Ads",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/7721787",
-      "platform": "greenhouse",
-      "matched_role": "Data Scientist",
-      "job_id": "7721787",
-      "posted_date": "2026-03-16"
-    },
-    {
-      "company": "Reddit",
-      "title": "Staff Data Scientist, Ads",
       "location": "Remote - Ontario, Canada",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7721851",
       "platform": "greenhouse",
       "matched_role": "Data Scientist",
       "job_id": "7721851",
+      "posted_date": "2026-03-16"
+    },
+    {
+      "company": "Reddit",
+      "title": "Staff Data Scientist, Ads",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7721787",
+      "platform": "greenhouse",
+      "matched_role": "Data Scientist",
+      "job_id": "7721787",
       "posted_date": "2026-03-16"
     },
     {
@@ -9987,22 +9917,22 @@
     {
       "company": "Reddit",
       "title": "Staff Machine Learning Engineer, Ads Foundational Representations",
-      "location": "New York City, NY",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8382925",
-      "platform": "greenhouse",
-      "matched_role": "Machine Learning Engineer",
-      "job_id": "8382925",
-      "posted_date": "2026-11-12"
-    },
-    {
-      "company": "Reddit",
-      "title": "Staff Machine Learning Engineer, Ads Foundational Representations",
       "location": "Remote - The Netherlands",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8018517",
       "platform": "greenhouse",
       "matched_role": "Machine Learning Engineer",
       "job_id": "8018517",
       "posted_date": "2026-06-19"
+    },
+    {
+      "company": "Reddit",
+      "title": "Staff Machine Learning Engineer, Ads Foundational Representations",
+      "location": "New York City, NY",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8382925",
+      "platform": "greenhouse",
+      "matched_role": "Machine Learning Engineer",
+      "job_id": "8382925",
+      "posted_date": "2026-11-12"
     },
     {
       "company": "Reddit",
@@ -10146,6 +10076,16 @@
     },
     {
       "company": "Robinhood",
+      "title": "Analytics Engineer, Finance & Strategy",
+      "location": "Menlo Park, CA",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8464636?t=gh_src=&gh_jid=8464636",
+      "platform": "greenhouse",
+      "matched_role": "Analytics Engineer",
+      "job_id": "8464636",
+      "posted_date": "2026-12-21"
+    },
+    {
+      "company": "Robinhood",
       "title": "Data Scientist Product, Corporate Strategy",
       "location": "Menlo Park, CA",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149",
@@ -10153,6 +10093,16 @@
       "matched_role": "Data Scientist",
       "job_id": "8477149",
       "posted_date": "2026-12-14"
+    },
+    {
+      "company": "Robinhood",
+      "title": "Senior Data Scientist, Brokerage",
+      "location": "Menlo Park, CA; New York, NY",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8502577?t=gh_src=&gh_jid=8502577",
+      "platform": "greenhouse",
+      "matched_role": "Data Scientist",
+      "job_id": "8502577",
+      "posted_date": "2026-12-21"
     },
     {
       "company": "Robinhood",
@@ -10487,56 +10437,6 @@
     {
       "company": "Rubrik",
       "title": "Senior AI Engineer - Enterprise Agentic Systems",
-      "location": "Bangalore",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
-      "platform": "greenhouse",
-      "matched_role": "AI Engineer",
-      "job_id": "8273724",
-      "posted_date": "2026-10-21"
-    },
-    {
-      "company": "Rubrik",
-      "title": "Senior AI Engineer - Enterprise Agentic Systems",
-      "location": "Bengaluru, India",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8318071?gh_jid=8318071",
-      "platform": "greenhouse",
-      "matched_role": "AI Engineer",
-      "job_id": "8318071",
-      "posted_date": "2026-11-25"
-    },
-    {
-      "company": "Rubrik",
-      "title": "Senior AI Engineer - Enterprise Agentic Systems",
-      "location": "Bangalore, India",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
-      "platform": "greenhouse",
-      "matched_role": "AI Engineer",
-      "job_id": "8358790",
-      "posted_date": "2026-11-21"
-    },
-    {
-      "company": "Rubrik",
-      "title": "Senior AI Engineer - Enterprise Agentic Systems",
-      "location": "Bangalore",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834",
-      "platform": "greenhouse",
-      "matched_role": "AI Engineer",
-      "job_id": "8273834",
-      "posted_date": "2026-10-15"
-    },
-    {
-      "company": "Rubrik",
-      "title": "Senior AI Engineer - Enterprise Agentic Systems",
-      "location": "Bangalore",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8273717?gh_jid=8273717",
-      "platform": "greenhouse",
-      "matched_role": "AI Engineer",
-      "job_id": "8273717",
-      "posted_date": "2026-10-21"
-    },
-    {
-      "company": "Rubrik",
-      "title": "Senior AI Engineer - Enterprise Agentic Systems",
       "location": "Bangalore, India",
       "url": "https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808",
       "platform": "greenhouse",
@@ -10553,6 +10453,56 @@
       "matched_role": "AI Engineer",
       "job_id": "8318044",
       "posted_date": "2026-10-28"
+    },
+    {
+      "company": "Rubrik",
+      "title": "Senior AI Engineer - Enterprise Agentic Systems",
+      "location": "Bangalore, India",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
+      "platform": "greenhouse",
+      "matched_role": "AI Engineer",
+      "job_id": "8358790",
+      "posted_date": "2026-11-21"
+    },
+    {
+      "company": "Rubrik",
+      "title": "Senior AI Engineer - Enterprise Agentic Systems",
+      "location": "Bangalore",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
+      "platform": "greenhouse",
+      "matched_role": "AI Engineer",
+      "job_id": "8273724",
+      "posted_date": "2026-10-21"
+    },
+    {
+      "company": "Rubrik",
+      "title": "Senior AI Engineer - Enterprise Agentic Systems",
+      "location": "Bangalore",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8273717?gh_jid=8273717",
+      "platform": "greenhouse",
+      "matched_role": "AI Engineer",
+      "job_id": "8273717",
+      "posted_date": "2026-10-21"
+    },
+    {
+      "company": "Rubrik",
+      "title": "Senior AI Engineer - Enterprise Agentic Systems",
+      "location": "Bangalore",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834",
+      "platform": "greenhouse",
+      "matched_role": "AI Engineer",
+      "job_id": "8273834",
+      "posted_date": "2026-10-15"
+    },
+    {
+      "company": "Rubrik",
+      "title": "Senior AI Engineer - Enterprise Agentic Systems",
+      "location": "Bengaluru, India",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8318071?gh_jid=8318071",
+      "platform": "greenhouse",
+      "matched_role": "AI Engineer",
+      "job_id": "8318071",
+      "posted_date": "2026-11-25"
     },
     {
       "company": "Rubrik",
@@ -10687,21 +10637,21 @@
     {
       "company": "Samsara",
       "title": "Staff Applied Scientist, Safety AI",
-      "location": "Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Ontario",
-      "url": "https://www.samsara.com/company/careers/roles/8478589?gh_jid=8478589",
-      "platform": "greenhouse",
-      "matched_role": "Applied Scientist",
-      "job_id": "8478589",
-      "posted_date": "2026-12-14"
-    },
-    {
-      "company": "Samsara",
-      "title": "Staff Applied Scientist, Safety AI",
       "location": "Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US",
       "url": "https://www.samsara.com/company/careers/roles/8430147?gh_jid=8430147",
       "platform": "greenhouse",
       "matched_role": "Applied Scientist",
       "job_id": "8430147",
+      "posted_date": "2026-12-14"
+    },
+    {
+      "company": "Samsara",
+      "title": "Staff Applied Scientist, Safety AI",
+      "location": "Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Ontario",
+      "url": "https://www.samsara.com/company/careers/roles/8478589?gh_jid=8478589",
+      "platform": "greenhouse",
+      "matched_role": "Applied Scientist",
+      "job_id": "8478589",
       "posted_date": "2026-12-14"
     },
     {
@@ -10737,22 +10687,22 @@
     {
       "company": "Scale AI",
       "title": "Senior Applied AI Engineer",
-      "location": "Kuwait City, Kuwait",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751149005",
-      "platform": "greenhouse",
-      "matched_role": "AI Engineer",
-      "job_id": "4751149005",
-      "posted_date": "2026-11-10"
-    },
-    {
-      "company": "Scale AI",
-      "title": "Senior Applied AI Engineer",
       "location": "London, UK",
       "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751081005",
       "platform": "greenhouse",
       "matched_role": "AI Engineer",
       "job_id": "4751081005",
       "posted_date": "2026-11-04"
+    },
+    {
+      "company": "Scale AI",
+      "title": "Senior Applied AI Engineer",
+      "location": "Kuwait City, Kuwait",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751149005",
+      "platform": "greenhouse",
+      "matched_role": "AI Engineer",
+      "job_id": "4751149005",
+      "posted_date": "2026-11-10"
     },
     {
       "company": "Scale AI",
@@ -10877,21 +10827,21 @@
     {
       "company": "Sigma Computing",
       "title": "Staff AI/ML Engineer",
-      "location": "New York City, NY",
-      "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7767733003",
-      "platform": "greenhouse",
-      "matched_role": "Machine Learning Engineer",
-      "job_id": "7767733003",
-      "posted_date": "2026-06-09"
-    },
-    {
-      "company": "Sigma Computing",
-      "title": "Staff AI/ML Engineer",
       "location": "San Francisco, CA",
       "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7767730003",
       "platform": "greenhouse",
       "matched_role": "Machine Learning Engineer",
       "job_id": "7767730003",
+      "posted_date": "2026-06-09"
+    },
+    {
+      "company": "Sigma Computing",
+      "title": "Staff AI/ML Engineer",
+      "location": "New York City, NY",
+      "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7767733003",
+      "platform": "greenhouse",
+      "matched_role": "Machine Learning Engineer",
+      "job_id": "7767733003",
       "posted_date": "2026-06-09"
     },
     {
@@ -11146,6 +11096,16 @@
     },
     {
       "company": "Socure",
+      "title": "Data Scientist II, Client Analysis",
+      "location": "Hub - New York",
+      "url": "https://jobs.ashbyhq.com/socure/095be3e2-8fbc-49c6-84cb-1d765d0a8576",
+      "platform": "ashby",
+      "matched_role": "Data Scientist",
+      "job_id": "095be3e2-8fbc-49c6-84cb-1d765d0a8576",
+      "posted_date": "2026-12-21"
+    },
+    {
+      "company": "Socure",
       "title": "Data Scientist II, Fraud & Risk",
       "location": "Hub - San Francisco",
       "url": "https://jobs.ashbyhq.com/socure/05533c4e-1c59-4ae8-b12c-6acad3757a77",
@@ -11206,16 +11166,6 @@
     },
     {
       "company": "Socure",
-      "title": "Staff AI Engineer, New Ventures",
-      "location": "Hub - San Francisco",
-      "url": "https://jobs.ashbyhq.com/socure/9f8910cf-ccce-4cb0-82d0-6cc9261e67a9",
-      "platform": "ashby",
-      "matched_role": "AI Engineer",
-      "job_id": "9f8910cf-ccce-4cb0-82d0-6cc9261e67a9",
-      "posted_date": "2026-12-01"
-    },
-    {
-      "company": "Socure",
       "title": "Staff Data Scientist - Digital Intelligence",
       "location": "Hybrid - San Francisco, CA",
       "url": "https://jobs.ashbyhq.com/socure/37ee4c0c-2b5b-4fc0-a485-f921c40a7861",
@@ -11253,16 +11203,6 @@
       "matched_role": "Data Scientist",
       "job_id": "188b635a-5534-4e1b-bdaf-1e6dfea86aad",
       "posted_date": "2026-09-23"
-    },
-    {
-      "company": "Socure",
-      "title": "Staff Machine Learning Engineer, New Ventures",
-      "location": "Hub - San Francisco",
-      "url": "https://jobs.ashbyhq.com/socure/1308bc19-1316-4112-bd49-470bceff9447",
-      "platform": "ashby",
-      "matched_role": "Machine Learning Engineer",
-      "job_id": "1308bc19-1316-4112-bd49-470bceff9447",
-      "posted_date": "2026-12-01"
     },
     {
       "company": "SoFi",
@@ -11337,16 +11277,6 @@
     {
       "company": "SpaceX",
       "title": "Forward Deployed Engineering Partner Manager",
-      "location": "New York City, NY",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8976509002?gh_jid=8976509002",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8976509002",
-      "posted_date": "2026-12-08"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Forward Deployed Engineering Partner Manager",
       "location": "San Francisco, CA",
       "url": "https://boards.greenhouse.io/spacex/jobs/8971179002?gh_jid=8971179002",
       "platform": "greenhouse",
@@ -11356,13 +11286,23 @@
     },
     {
       "company": "SpaceX",
-      "title": "Regional Director, Forward Deployed Engineering",
+      "title": "Forward Deployed Engineering Partner Manager",
       "location": "New York City, NY",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8950883002?gh_jid=8950883002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8976509002?gh_jid=8976509002",
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
-      "job_id": "8950883002",
-      "posted_date": "2026-11-30"
+      "job_id": "8976509002",
+      "posted_date": "2026-12-08"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Power Electronics Research Engineer, Satellites (Starlink) ",
+      "location": "Redmond, WA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8994230002?gh_jid=8994230002",
+      "platform": "greenhouse",
+      "matched_role": "Research Engineer",
+      "job_id": "8994230002",
+      "posted_date": "2026-12-21"
     },
     {
       "company": "SpaceX",
@@ -11372,6 +11312,16 @@
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
       "job_id": "8946156002",
+      "posted_date": "2026-11-30"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Regional Director, Forward Deployed Engineering",
+      "location": "New York City, NY",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8950883002?gh_jid=8950883002",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8950883002",
       "posted_date": "2026-11-30"
     },
     {
@@ -11407,16 +11357,6 @@
     {
       "company": "SpaceX",
       "title": "Solutions Strategy & Operations Manager, Forward Deployed Engineering",
-      "location": "Austin, TX",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8967210002?gh_jid=8967210002",
-      "platform": "greenhouse",
-      "matched_role": "Forward Deployed Engineer",
-      "job_id": "8967210002",
-      "posted_date": "2026-12-01"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Solutions Strategy & Operations Manager, Forward Deployed Engineering",
       "location": "San Francisco, CA",
       "url": "https://boards.greenhouse.io/spacex/jobs/8946470002?gh_jid=8946470002",
       "platform": "greenhouse",
@@ -11432,6 +11372,16 @@
       "platform": "greenhouse",
       "matched_role": "Forward Deployed Engineer",
       "job_id": "8967204002",
+      "posted_date": "2026-12-01"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Solutions Strategy & Operations Manager, Forward Deployed Engineering",
+      "location": "Austin, TX",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8967210002?gh_jid=8967210002",
+      "platform": "greenhouse",
+      "matched_role": "Forward Deployed Engineer",
+      "job_id": "8967210002",
       "posted_date": "2026-12-01"
     },
     {
@@ -11637,21 +11587,21 @@
     {
       "company": "Stripe",
       "title": "PhD Machine Learning Engineer, Intern",
-      "location": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8328664",
-      "platform": "greenhouse",
-      "matched_role": "Machine Learning Engineer",
-      "job_id": "8328664",
-      "posted_date": "2026-10-30"
-    },
-    {
-      "company": "Stripe",
-      "title": "PhD Machine Learning Engineer, Intern",
       "location": "San Francisco, New York City, Seattle",
       "url": "https://stripe.com/jobs/search?gh_jid=8328662",
       "platform": "greenhouse",
       "matched_role": "Machine Learning Engineer",
       "job_id": "8328662",
+      "posted_date": "2026-10-30"
+    },
+    {
+      "company": "Stripe",
+      "title": "PhD Machine Learning Engineer, Intern",
+      "location": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+      "platform": "greenhouse",
+      "matched_role": "Machine Learning Engineer",
+      "job_id": "8328664",
       "posted_date": "2026-10-30"
     },
     {
@@ -11827,21 +11777,21 @@
     {
       "company": "The Trade Desk",
       "title": "Senior Applied Scientist, Measurement",
-      "location": "New York",
-      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5313499007",
-      "platform": "greenhouse",
-      "matched_role": "Applied Scientist",
-      "job_id": "5313499007",
-      "posted_date": "2026-12-01"
-    },
-    {
-      "company": "The Trade Desk",
-      "title": "Senior Applied Scientist, Measurement",
       "location": "Bellevue",
       "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5306705007",
       "platform": "greenhouse",
       "matched_role": "Applied Scientist",
       "job_id": "5306705007",
+      "posted_date": "2026-12-01"
+    },
+    {
+      "company": "The Trade Desk",
+      "title": "Senior Applied Scientist, Measurement",
+      "location": "New York",
+      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5313499007",
+      "platform": "greenhouse",
+      "matched_role": "Applied Scientist",
+      "job_id": "5313499007",
       "posted_date": "2026-12-01"
     },
     {
@@ -12366,7 +12316,7 @@
     },
     {
       "company": "Waymo",
-      "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
       "location": "Mountain View, California",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
       "platform": "greenhouse",
@@ -12487,22 +12437,22 @@
     {
       "company": "Waymo",
       "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
-      "location": "Mountain View, CA, USA; San Francisco, CA, USA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8380137",
-      "platform": "greenhouse",
-      "matched_role": "Machine Learning Engineer",
-      "job_id": "8380137",
-      "posted_date": "2026-11-17"
-    },
-    {
-      "company": "Waymo",
-      "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
       "location": "Mountain View, CA, USA; San Francisco, CA, USA; Pittsburgh, PA, USA",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=7456936",
       "platform": "greenhouse",
       "matched_role": "Machine Learning Engineer",
       "job_id": "7456936",
       "posted_date": "2025-12-15"
+    },
+    {
+      "company": "Waymo",
+      "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
+      "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8380137",
+      "platform": "greenhouse",
+      "matched_role": "Machine Learning Engineer",
+      "job_id": "8380137",
+      "posted_date": "2026-11-17"
     },
     {
       "company": "Waymo",
@@ -12777,32 +12727,12 @@
     {
       "company": "Wrike",
       "title": "Senior Data Scientist",
-      "location": "Poland - Remote",
-      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765345005",
+      "location": "Czech Republic - Remote",
+      "url": "https://job-boards.greenhouse.io/wrike/jobs/4713775005",
       "platform": "greenhouse",
       "matched_role": "Data Scientist",
-      "job_id": "4765345005",
-      "posted_date": "2026-12-17"
-    },
-    {
-      "company": "Wrike",
-      "title": "Senior Data Scientist",
-      "location": "Prague",
-      "url": "https://job-boards.greenhouse.io/wrike/jobs/4353721005",
-      "platform": "greenhouse",
-      "matched_role": "Data Scientist",
-      "job_id": "4353721005",
-      "posted_date": "2023-12-29"
-    },
-    {
-      "company": "Wrike",
-      "title": "Senior Data Scientist",
-      "location": "Estonia - Remote",
-      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765347005",
-      "platform": "greenhouse",
-      "matched_role": "Data Scientist",
-      "job_id": "4765347005",
-      "posted_date": "2026-12-17"
+      "job_id": "4713775005",
+      "posted_date": "2026-07-10"
     },
     {
       "company": "Wrike",
@@ -12817,12 +12747,32 @@
     {
       "company": "Wrike",
       "title": "Senior Data Scientist",
-      "location": "Czech Republic - Remote",
-      "url": "https://job-boards.greenhouse.io/wrike/jobs/4713775005",
+      "location": "Poland - Remote",
+      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765345005",
       "platform": "greenhouse",
       "matched_role": "Data Scientist",
-      "job_id": "4713775005",
-      "posted_date": "2026-07-10"
+      "job_id": "4765345005",
+      "posted_date": "2026-12-17"
+    },
+    {
+      "company": "Wrike",
+      "title": "Senior Data Scientist",
+      "location": "Estonia - Remote",
+      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765347005",
+      "platform": "greenhouse",
+      "matched_role": "Data Scientist",
+      "job_id": "4765347005",
+      "posted_date": "2026-12-17"
+    },
+    {
+      "company": "Wrike",
+      "title": "Senior Data Scientist",
+      "location": "Prague",
+      "url": "https://job-boards.greenhouse.io/wrike/jobs/4353721005",
+      "platform": "greenhouse",
+      "matched_role": "Data Scientist",
+      "job_id": "4353721005",
+      "posted_date": "2023-12-29"
     },
     {
       "company": "Wrike",
